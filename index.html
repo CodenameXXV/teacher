@@ -678,6 +678,22 @@ const fine=matchMedia('(hover:hover) and (pointer:fine)'),aboutEl=document.getEl
   })(t0);
   return dur;
  };
+ /* Страховка на телефоні: якщо після жесту/інерції сторінка зупинилась між сервісами — дотягуємо до найближчого */
+ let settleT=0;
+ function settle(){
+  if(fine.matches||tS||root.classList.contains('flying')||performance.now()<busyUntil)return;
+  if(mnav.classList.contains('open')||aboutEl.classList.contains('open'))return;
+  const maxY=root.scrollHeight-innerHeight,y=scrollY;
+  let i=0;pages.forEach((el,k)=>{if(el.offsetTop<=y+1)i=k});
+  const el=pages[i],top=el.offsetTop;
+  if(isTall(el))return;
+  const nx=i<PN-1?Math.min(pages[i+1].offsetTop,maxY):top;
+  const tg=(y-top<Math.abs(nx-y))?top:nx;
+  if(Math.abs(tg-y)<2)return;
+  busyUntil=performance.now()+navTo(tg,320)+40;
+ }
+ addEventListener('scroll',()=>{clearTimeout(settleT);settleT=setTimeout(settle,150);},{passive:true});
+ addEventListener('touchend',()=>{clearTimeout(settleT);settleT=setTimeout(settle,700);},{passive:true});
  document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{
   b.blur();setMenu(false,false);
   const g=b.dataset.go;
