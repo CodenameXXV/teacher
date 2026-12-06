@@ -112,7 +112,7 @@ button{font:inherit;color:inherit}
 .menu em{font-style:normal;font-size:12px;opacity:.5;font-variant-numeric:tabular-nums}
 
 html{scroll-snap-type:y proximity}
-@media (pointer:coarse){html{scroll-snap-type:none}}
+@media (pointer:coarse){html{scroll-snap-type:y mandatory}.ch,.web{scroll-snap-stop:always}}
 @media (hover:hover) and (pointer:fine){html{scroll-snap-type:none}}
 .ch{min-height:100vh;min-height:100svh;position:relative;scroll-snap-align:start}
 .web{scroll-snap-align:start}
@@ -571,7 +571,7 @@ body.jump main{opacity:0;transition-duration:.16s}
  let wrun=false,wt=0,wid=0,wl=0,tpad=0;
  function wstop(){wrun=false;cancelAnimationFrame(wid);}
  function stop(){cancelAnimationFrame(anim);wstop();root.classList.remove('flying');}
- addEventListener('mousedown',stop,{passive:true});
+ ['touchstart','mousedown'].forEach(ev=>addEventListener(ev,stop,{passive:true}));
  function wtick(t){
   const dt=Math.min(64,Math.max(1,t-wl)),cur=scrollY,d=wt-cur;wl=t;
   if(Math.abs(d)<1.5){scrollTo(0,wt);wstop();root.classList.remove('flying');return;}
@@ -626,39 +626,6 @@ const fine=matchMedia('(hover:hover) and (pointer:fine)'),aboutEl=document.getEl
   if(!wrun){wt=scrollY;wrun=true;wl=now;root.classList.add('flying');wid=requestAnimationFrame(wtick);}
   wt=Math.max(0,Math.min(root.scrollHeight-innerHeight,wt+dy));
  },{passive:false});
- /* Мобільний свайп: рівно одна сторінка за жест, плавна анімація */
- let tS=null;
- const tBlock=e=>mnav.classList.contains('open')||aboutEl.classList.contains('open');
- addEventListener('touchstart',e=>{
-  const now=performance.now();
-  if(e.touches.length!==1){tS=null;return;}
-  const t=e.touches[0],ex=e.target.closest&&e.target.closest('.menu,.abs,.dev.live');
-  tS={y:t.clientY,x:t.clientX,t:now,ex:!!ex||tBlock(),lock:0};
-  if(now>=busyUntil)stop();
- },{passive:true});
- addEventListener('touchmove',e=>{
-  if(!tS||tS.ex)return;
-  if(performance.now()<busyUntil){if(e.cancelable)e.preventDefault();return;}
-  const t=e.touches[0],dy=t.clientY-tS.y,dx=t.clientX-tS.x;
-  if(!tS.lock){
-   if(Math.abs(dy)<3&&Math.abs(dx)<3)return;
-   if(Math.abs(dx)>Math.abs(dy)||pageTarget(dy<0?1:-1)===null){tS.ex=true;return;}
-   tS.lock=dy<0?1:-1;
-  }
-  if(e.cancelable)e.preventDefault();
- },{passive:false});
- addEventListener('touchend',e=>{
-  const s=tS;tS=null;
-  if(!s||!s.lock)return;
-  const now=performance.now();
-  if(now<busyUntil)return;
-  const t=e.changedTouches[0],dy=t.clientY-s.y,dt=Math.max(1,now-s.t),v=Math.abs(dy)/dt;
-  if(Math.sign(dy)!==-s.lock)return;
-  if(!(Math.abs(dy)>40||(Math.abs(dy)>14&&v>.3)))return;
-  const y=pageTarget(s.lock);
-  if(y!==null)busyUntil=now+navTo(y,650)+50;
- },{passive:true});
- addEventListener('touchcancel',()=>{tS=null},{passive:true});
  window.navTo=function(y,len){
   stop();
   y=Math.max(0,Math.min(root.scrollHeight-innerHeight,Math.round(y)));
@@ -678,22 +645,6 @@ const fine=matchMedia('(hover:hover) and (pointer:fine)'),aboutEl=document.getEl
   })(t0);
   return dur;
  };
- /* Страховка на телефоні: якщо після жесту/інерції сторінка зупинилась між сервісами — дотягуємо до найближчого */
- let settleT=0;
- function settle(){
-  if(fine.matches||tS||root.classList.contains('flying')||performance.now()<busyUntil)return;
-  if(mnav.classList.contains('open')||aboutEl.classList.contains('open'))return;
-  const maxY=root.scrollHeight-innerHeight,y=scrollY;
-  let i=0;pages.forEach((el,k)=>{if(el.offsetTop<=y+1)i=k});
-  const el=pages[i],top=el.offsetTop;
-  if(isTall(el))return;
-  const nx=i<PN-1?Math.min(pages[i+1].offsetTop,maxY):top;
-  const tg=(y-top<Math.abs(nx-y))?top:nx;
-  if(Math.abs(tg-y)<2)return;
-  busyUntil=performance.now()+navTo(tg,320)+40;
- }
- addEventListener('scroll',()=>{clearTimeout(settleT);settleT=setTimeout(settle,150);},{passive:true});
- addEventListener('touchend',()=>{clearTimeout(settleT);settleT=setTimeout(settle,700);},{passive:true});
  document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{
   b.blur();setMenu(false,false);
   const g=b.dataset.go;
