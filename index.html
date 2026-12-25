@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>22 сервіси для вчителя — Ігор Сергійович</title>
+<title>24 сервіси для вчителя — Ігор Сергійович</title>
 <link rel="icon" href="https://raw.githubusercontent.com/CodenameXXV/teacher/refs/heads/main/icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -239,6 +239,134 @@ body.jump main{opacity:0;transition-duration:.16s}
  .rail{display:none}.intro .ttl,.outro .ttl{font-size:clamp(30px,6vw,48px)}.chips{margin-top:14px}.cue{display:none}
 }
 
+@media (min-width:821px) and (min-height:561px){
+ main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ main>*{grid-column:1/-1}
+ main>.svc{grid-column:auto;--dw:min(100%,max(340px,calc((100svh - 450px) * 1.6)))}
+ main>.svc .pin{padding-top:96px;padding-bottom:28px}
+ main>.svc.cl .pin{padding-left:clamp(20px,3.5vw,64px);padding-right:clamp(12px,1.4vw,28px)}
+ main>.svc.cr .pin{padding-left:clamp(12px,1.4vw,28px);padding-right:clamp(40px,3.5vw,64px)}
+ main>.svc .inner{grid-template-columns:minmax(0,var(--dw));justify-content:center;gap:22px}
+ main>section.svc .dev{order:-1;width:100%;margin:0;justify-self:stretch}
+ main>.svc .ttl{font-size:clamp(26px,min(2.8vw,4.6vh),44px)}
+ main>.svc .tag{margin-bottom:10px}
+ main>.svc .desc{margin-top:12px;font-size:clamp(15px,1.15vw,17px)}
+ main>.svc .why{margin-top:14px;gap:7px}
+ main>.svc .why li{font-size:14.5px}
+ main>.svc .cta{margin-top:18px}
+ main>.svc .btn{padding:12px 22px;font-size:15px}
+ main>.svc::before{font-size:22vw;bottom:-3vw}
+ main>.svc.on .dev:not(.live) .screen::after{width:max-content;max-width:92%;white-space:normal;text-align:center;font-size:12px}
+}
+@media (min-width:821px) and (min-height:561px) and (max-height:820px){
+ main>.svc{--dw:min(100%,max(340px,calc((100svh - 360px) * 1.6)))}
+ main>.svc .why{display:none}
+}
+
+@media (min-width:1100px) and (min-height:600px){
+ body main>section.svc{min-height:50vh;min-height:50svh;--dw:min(58%,calc((50svh - 124px) * 1.6))}
+ body main>section.svc .pin{min-height:50vh;min-height:50svh;padding-top:80px;padding-bottom:12px}
+ body main>section.svc:nth-of-type(4n),body main>section.svc:nth-of-type(4n+1){scroll-snap-align:none}
+ body main>section.svc:nth-of-type(4n) .pin,body main>section.svc:nth-of-type(4n+1) .pin{padding-top:12px;padding-bottom:28px}
+ body main>section.svc .inner{grid-template-columns:var(--dw) minmax(0,1fr);gap:clamp(14px,1.4vw,24px);max-width:900px}
+ body main>section.svc .ttl{font-size:clamp(20px,min(1.8vw,3.4vh),32px);line-height:1.1}
+ body main>section.svc .tag{margin-bottom:8px;padding:3px 10px;font-size:12px}
+ body main>section.svc .desc{margin-top:8px;font-size:clamp(13px,1vw,15.5px);line-height:1.45;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+ body main>section.svc .why{display:none}
+ body main>section.svc .cta{margin-top:12px;gap:8px}
+ body main>section.svc .btn{padding:8px 15px;font-size:13.5px}
+ body main>section.svc::before{display:none}
+ body main>section.svc .bar{padding:7px 10px}
+ body main>section.svc .bar i{width:8px;height:8px}
+ body main>section.svc .bar span{font-size:11px;padding:2px 8px}
+ body main>section.svc.on .dev:not(.live){box-shadow:0 18px 44px rgba(0,0,0,.45)}
+ body main>section.svc.on .dev:not(.live) .screen::after{display:none}
+}
+@media (min-width:1100px) and (min-height:600px) and (max-height:720px){
+ body main>section.svc .tag{display:none}
+}
+
+@media (min-width:821px){
+ html{scroll-snap-type:none}
+ main>.svc{--q:1!important;--x:0!important;--p:0!important;--f:0!important}
+ main>.svc .txt{opacity:1}
+ main>.svc .dev::after{display:none}
+}
+
+.ds{display:none}
+@media (min-width:821px){
+ .desc .dl{display:none}
+ .desc .ds{display:inline}
+ main>section.svc .try{display:none}
+ main>section.svc .screen::after{display:none!important}
+}
+
+@media (min-width:821px){
+ .menu button.on{background:none;color:rgba(255,255,255,.88)}
+ .menu button.on:hover,.menu button.on:focus-visible{background:rgba(255,255,255,.1);color:#fff}
+ .menu button.on svg{background:rgba(255,255,255,.08);filter:none}
+}
+
+.find{display:none}
+@media (min-width:821px){
+ .find{display:block;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(460px,calc(100vw - 600px));min-width:220px;pointer-events:auto}
+ .find input{width:100%;height:48px;padding:0 22px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.12);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff;font:600 15px 'Onest',system-ui,sans-serif;outline:none;transition:background .2s}
+ .find input:hover,.find input:focus{background:rgba(255,255,255,.22)}
+ .find input::placeholder{color:rgba(255,255,255,.5);font-weight:500;opacity:1}
+ .flist{position:absolute;left:0;right:0;top:56px;max-height:min(420px,70vh);overflow-y:auto;overscroll-behavior:contain;padding:8px;border-radius:20px;background:rgba(14,15,21,.97);border:1px solid rgba(255,255,255,.18);box-shadow:0 24px 70px rgba(0,0,0,.55)}
+ .flist[hidden]{display:none}
+ .flist button{display:block;width:100%;padding:9px 14px;border:0;border-radius:12px;background:none;text-align:left;cursor:pointer;font-size:14.5px;font-weight:600}
+ .flist button small{display:block;margin-top:2px;font-size:13px;font-weight:400;color:rgba(255,255,255,.62)}
+ .flist button.sel,.flist button:hover{background:rgba(255,255,255,.12)}
+ .flist p{padding:10px 14px;font-size:14px;color:rgba(255,255,255,.65)}
+ main>.svc:not(.on) a{pointer-events:auto}
+ main>.svc .inner{transition:opacity .3s ease,filter .3s ease}
+ body.pick main>.svc:not(.picked) .inner{opacity:.35;filter:saturate(.5)}
+ body.pick main>.svc.picked .dev{border-color:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.3),0 0 70px rgba(255,255,255,.2)}
+}
+
+@media (min-width:821px){
+ .hud{transition:padding .35s ease}
+ .hud .hl{height:90px;transition:height .35s ease}
+ .hud.sc{padding-top:14px;padding-bottom:14px}
+ .hud.sc .hl{height:48px}
+ .hud::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,11,16,.82),rgba(10,11,16,.62));backdrop-filter:blur(20px) saturate(1.4);-webkit-backdrop-filter:blur(20px) saturate(1.4);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 12px 36px rgba(0,0,0,.35);opacity:0;transition:opacity .35s ease;pointer-events:none}
+ .hud.sc::before{opacity:1}
+}
+
+.ext{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:linear-gradient(135deg,#1e6b45,#12324a);font-size:clamp(16px,2vw,26px);color:#fff}
+.ext b{text-align:center;padding:0 16px}
+.ext svg{width:28%;max-width:110px;height:auto}
+.ch:not(.on) .ext{pointer-events:auto}
+
+.cat{display:none}
+@media (min-width:821px){
+ .cat{display:flex;align-items:center;gap:14px;grid-column:1/-1;padding:44px clamp(20px,3.5vw,64px) 8px;font-size:clamp(28px,2.8vw,40px);font-weight:700;letter-spacing:-.03em;line-height:1.1}
+ .cat::before{content:"";width:6px;height:1em;border-radius:4px;background:linear-gradient(180deg,#ff7a59,#7a4ad6)}
+}
+@media (min-width:1100px) and (min-height:600px){
+ body main>section.svc,body main>section.svc .pin{min-height:0}
+ body main>section.svc .pin,body main>section.svc:nth-of-type(4n) .pin,body main>section.svc:nth-of-type(4n+1) .pin{padding-top:18px;padding-bottom:18px}
+}
+
+@media (min-width:821px){
+ .cat{padding-top:16px;padding-bottom:4px;font-size:clamp(26px,2.4vw,34px)}
+}
+@media (min-width:1100px) and (min-height:600px){
+ body main>section.svc .pin,body main>section.svc:nth-of-type(4n) .pin,body main>section.svc:nth-of-type(4n+1) .pin{padding-top:10px;padding-bottom:10px}
+}
+
+@media (min-width:1100px) and (min-height:600px){
+ .cat{height:60px}
+ body main>section.svc,body main>section.svc .pin{--h:calc((100vh - 136px) / 2);--h:calc((100svh - 136px) / 2);min-height:var(--h)}
+ body main>section.svc.gap{margin-top:60px}
+ body main>section.svc.fill{margin-bottom:calc((100svh - 136px) / 2)}
+}
+
+.lang{pointer-events:auto;flex:none;width:48px;height:48px;border-radius:999px;cursor:pointer;font-size:14px;font-weight:700;color:#fff;background:rgba(255,255,255,.12);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.2);transition:background .2s}
+.lang:hover{background:rgba(255,255,255,.22)}
+html[lang="en"] .svc.on .dev:not(.live) .screen::after{content:"Tap “Try it here” to use it right on this page"}
+
 /* back to top */
 .totop{position:fixed;right:max(clamp(14px,2.4vw,32px),env(safe-area-inset-right,0px));bottom:max(clamp(14px,2.4vw,32px),env(safe-area-inset-bottom,0px));z-index:14;display:flex;align-items:center;gap:12px;padding:8px 22px 8px 8px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.12);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff;font-family:inherit;font-size:16px;font-weight:600;letter-spacing:-.01em;cursor:pointer;box-shadow:0 14px 40px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.12);opacity:0;visibility:hidden;transform:translateY(18px) scale(.94);transition:opacity .4s ease,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s linear .45s,background .2s,border-color .2s}
 .totop.show{opacity:1;visibility:visible;transform:none;transition:opacity .4s ease,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s,background .2s,border-color .2s}
@@ -254,7 +382,8 @@ body.jump main{opacity:0;transition-duration:.16s}
 <div id="sky" aria-hidden="true"></div>
 <div class="prog" id="prog"></div>
 <div class="hud"><div class="hl"><button type="button" class="brand" id="aboutBtn" aria-haspopup="dialog" aria-controls="about"><img src="https://raw.githubusercontent.com/CodenameXXV/teacher/refs/heads/main/551028142_2246065635895984_6450569543106551550_n.jpg" alt=""><span>Ігор Сергійович</span></button><a class="tg" href="https://t.me/ittchr" target="_blank" rel="noopener" aria-label="Telegram-канал"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M21.9 4.1 18.7 19.3c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.1 12.9 1.2 11.4c-1.1-.3-1.1-1 .2-1.6L20.5 2.5c.9-.3 1.7.2 1.4 1.6z"/></svg></a></div>
-<div class="hr"><button type="button" class="mbtn" id="mbtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="mnav"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Сервіси</span></button></div></div>
+<div class="find"><input id="q" type="search" placeholder="Пошук за назвою або описом" aria-label="Пошук сервісів" autocomplete="off"><div class="flist" id="flist" hidden></div></div>
+<div class="hr"><button type="button" class="lang" id="lang" aria-label="Switch to English">EN</button><button type="button" class="mbtn" id="mbtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="mnav"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Сервіси</span></button></div></div>
 <div class="ab" id="about" role="dialog" aria-modal="true" aria-labelledby="abT" aria-hidden="true"><div class="abc">
 <button type="button" class="abx" id="abX" aria-label="Закрити"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
 <div class="abs"><div class="abh"><img src="https://raw.githubusercontent.com/CodenameXXV/teacher/refs/heads/main/551028142_2246065635895984_6450569543106551550_n.jpg" alt=""><div><h2 id="abT">Ігор Сергійович</h2><p>Педагог · розробник освітніх цифрових інструментів</p></div></div>
@@ -283,232 +412,256 @@ body.jump main{opacity:0;transition-duration:.16s}
 <p class="abq">Це не просто вчитель, який розповідає колегам про нові технології. Це вчитель, який сам створює продукти, якими можуть користуватися інші педагоги.</p>
 <div class="abr"><a class="abt" href="https://t.me/ittchr" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#08080a" aria-hidden="true"><path d="M21.9 4.1 18.7 19.3c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.1 12.9 1.2 11.4c-1.1-.3-1.1-1 .2-1.6L20.5 2.5c.9-.3 1.7.2 1.4 1.6z"/></svg>Telegram-блог</a><a class="abt abt3" href="https://www.facebook.com/profile.php?id=100014777071573" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M13.6 21v-7.8h2.6l.4-3.1h-3V8.2c0-.9.3-1.5 1.6-1.5h1.6V3.9c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.3H7.9v3.1h2.7V21h3z"/></svg>Зв’язатися</a></div>
 </div></div></div>
-<nav class="rail" id="rail" aria-label="Сервіси"><div class="dots"><button type="button" data-go="s-edusearch" aria-label="Educational Search"><i></i></button><button type="button" data-go="s-calendar" aria-label="Календар учителя"><i></i></button><button type="button" data-go="s-planner" aria-label="Планер вчителя"><i></i></button><button type="button" data-go="s-englesson" aria-label="Генератор уроків англійської"><i></i></button><button type="button" data-go="s-voc" aria-label="Voc+"><i></i></button><button type="button" data-go="s-notebook" aria-label="Суперзошит!"><i></i></button><button type="button" data-go="s-ritmo" aria-label="Ритмо"><i></i></button><button type="button" data-go="s-reflection" aria-label="Рефлексія уроку"><i></i></button><button type="button" data-go="s-verbs" aria-label="Неправильні дієслова"><i></i></button><button type="button" data-go="s-warmup" aria-label="English WarmUP"><i></i></button><button type="button" data-go="s-roulette" aria-label="Класна Рулетка"><i></i></button><button type="button" data-go="s-logic" aria-label="Загадки на логіку"><i></i></button><button type="button" data-go="s-pacman" aria-label="Pac-Man English"><i></i></button><button type="button" data-go="s-htime" aria-label="Котра година?"><i></i></button><button type="button" data-go="s-wordsearch" aria-label="Пошук слів · Word Search"><i></i></button><button type="button" data-go="s-promptgen" aria-label="Генератор промту для інтерактиву"><i></i></button><button type="button" data-go="s-avgcalc" aria-label="Калькулятор середнього балу"><i></i></button><button type="button" data-go="s-translit" aria-label="Транслітерація імені"><i></i></button><button type="button" data-go="s-qr" aria-label="Генератор QR кодів"><i></i></button><button type="button" data-go="s-cutout" aria-label="Видалення фону"><i></i></button><button type="button" data-go="s-fruitsend" aria-label="Fruit Send"><i></i></button><button type="button" data-go="s-sharesite" aria-label="ShareSite"><i></i></button></div></nav>
-<div class="mnav" id="mnav" aria-hidden="true"><div class="mback" id="mback"></div><div class="menu" role="dialog" aria-label="Список сервісів"><div class="mh"><span>Усі сервіси</span><button type="button" class="mx" id="mx" aria-label="Закрити"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div><button type="button" class="x" data-go="top"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span>Початок</span></button><div class="mg">Планування</div><button type="button" data-go="s-edusearch"><img src="https://raw.githubusercontent.com/CodenameXXV/EduSearch/refs/heads/main/search.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Educational Search</span><em>1</em></button><button type="button" data-go="s-calendar"><img src="https://raw.githubusercontent.com/CodenameXXV/tcalendar/refs/heads/main/calendar.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Календар учителя</span><em>2</em></button><button type="button" data-go="s-planner"><img src="https://raw.githubusercontent.com/CodenameXXV/teacher/refs/heads/main/icon.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Планер вчителя</span><em>3</em></button><button type="button" data-go="s-englesson"><img src="https://raw.githubusercontent.com/CodenameXXV/lesson/refs/heads/main/book-mark.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Генератор уроків англійської</span><em>4</em></button><button type="button" data-go="s-voc"><img src="https://raw.githubusercontent.com/CodenameXXV/voc/refs/heads/main/dictionary.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Voc+</span><em>5</em></button><div class="mg">Урок</div><button type="button" data-go="s-notebook"><img src="https://raw.githubusercontent.com/CodenameXXV/date/refs/heads/main/date.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Суперзошит!</span><em>6</em></button><button type="button" data-go="s-ritmo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4H10a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H3.5A1.5 1.5 0 0 1 2 16.5z"/><path d="M22 5.5A1.5 1.5 0 0 0 20.5 4H14a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><span>Ритмо</span><em>7</em></button><button type="button" data-go="s-reflection"><img src="https://raw.githubusercontent.com/CodenameXXV/ref/refs/heads/main/ref.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Рефлексія уроку</span><em>8</em></button><button type="button" data-go="s-verbs"><img src="https://raw.githubusercontent.com/CodenameXXV/name/refs/heads/main/circle.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Неправильні дієслова</span><em>9</em></button><button type="button" data-go="s-warmup"><img src="https://raw.githubusercontent.com/CodenameXXV/warmup/refs/heads/main/EnWarmUP.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>English WarmUP</span><em>10</em></button><div class="mg">Інтерактив</div><button type="button" data-go="s-roulette"><img src="https://raw.githubusercontent.com/CodenameXXV/random/refs/heads/main/ruletka.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Класна Рулетка</span><em>11</em></button><button type="button" data-go="s-logic"><img src="https://raw.githubusercontent.com/CodenameXXV/logic/refs/heads/main/logic.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Загадки на логіку</span><em>12</em></button><button type="button" data-go="s-pacman"><img src="https://raw.githubusercontent.com/CodenameXXV/warmup/refs/heads/main/EnWarmUP.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Pac-Man English</span><em>13</em></button><button type="button" data-go="s-htime"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Котра година?</span><em>14</em></button><button type="button" data-go="s-wordsearch"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>Пошук слів · Word Search</span><em>15</em></button><button type="button" data-go="s-promptgen"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg><span>Генератор промту для інтерактиву</span><em>16</em></button><div class="mg">Утиліти</div><button type="button" data-go="s-avgcalc"><img src="https://raw.githubusercontent.com/CodenameXXV/tCalc/refs/heads/main/icon-192.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Калькулятор середнього балу</span><em>17</em></button><button type="button" data-go="s-translit"><img src="https://raw.githubusercontent.com/CodenameXXV/name/refs/heads/main/circle.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Транслітерація імені</span><em>18</em></button><button type="button" data-go="s-qr"><img src="https://raw.githubusercontent.com/CodenameXXV/qr/refs/heads/main/imageQR.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Генератор QR кодів</span><em>19</em></button><button type="button" data-go="s-cutout"><img src="https://raw.githubusercontent.com/CodenameXXV/cutout/refs/heads/main/icon.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Видалення фону</span><em>20</em></button><button type="button" data-go="s-fruitsend"><img src="https://raw.githubusercontent.com/CodenameXXV/teacher/refs/heads/main/strawberry.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Fruit Send</span><em>21</em></button><button type="button" data-go="s-sharesite"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>ShareSite</span><em>22</em></button><button type="button" class="x xb" data-go="webinars"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg><span>Вебінари</span></button></div></div>
+<nav class="rail" id="rail" aria-label="Сервіси"><div class="dots"><button type="button" data-go="s-edusearch" aria-label="Educational Search"><i></i></button><button type="button" data-go="s-calendar" aria-label="Календар учителя"><i></i></button><button type="button" data-go="s-planner" aria-label="Планер вчителя"><i></i></button><button type="button" data-go="s-englesson" aria-label="Генератор уроків англійської"><i></i></button><button type="button" data-go="s-voc" aria-label="Voc+"><i></i></button><button type="button" data-go="s-notebook" aria-label="Суперзошит!"><i></i></button><button type="button" data-go="s-ritmo" aria-label="Ритмо"><i></i></button><button type="button" data-go="s-reflection" aria-label="Рефлексія уроку"><i></i></button><button type="button" data-go="s-verbs" aria-label="Неправильні дієслова"><i></i></button><button type="button" data-go="s-warmup" aria-label="English WarmUP"><i></i></button><button type="button" data-go="s-roulette" aria-label="Класна Рулетка"><i></i></button><button type="button" data-go="s-logic" aria-label="Загадки на логіку"><i></i></button><button type="button" data-go="s-pacman" aria-label="Pac-Man English"><i></i></button><button type="button" data-go="s-htime" aria-label="Котра година?"><i></i></button><button type="button" data-go="s-wordsearch" aria-label="Пошук слів · Word Search"><i></i></button><button type="button" data-go="s-promptgen" aria-label="Генератор промту для інтерактиву"><i></i></button><button type="button" data-go="s-avgcalc" aria-label="Калькулятор середнього балу"><i></i></button><button type="button" data-go="s-translit" aria-label="Транслітерація імені"><i></i></button><button type="button" data-go="s-qr" aria-label="Генератор QR кодів"><i></i></button><button type="button" data-go="s-cutout" aria-label="Видалення фону"><i></i></button><button type="button" data-go="s-fruitsend" aria-label="Fruit Send"><i></i></button><button type="button" data-go="s-sharesite" aria-label="ShareSite"><i></i></button><button type="button" data-go="s-rotate" aria-label="Classroom Rotate"><i></i></button><button type="button" data-go="s-meet" aria-label="Помічник зустрічей Meet"><i></i></button></div></nav>
+<div class="mnav" id="mnav" aria-hidden="true"><div class="mback" id="mback"></div><div class="menu" role="dialog" aria-label="Список сервісів"><div class="mh"><span>Усі сервіси</span><button type="button" class="mx" id="mx" aria-label="Закрити"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div><button type="button" class="x" data-go="top"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span>Початок</span></button><div class="mg">Планування</div><button type="button" data-go="s-edusearch"><img src="https://raw.githubusercontent.com/CodenameXXV/EduSearch/refs/heads/main/search.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Educational Search</span><em>1</em></button><button type="button" data-go="s-calendar"><img src="https://raw.githubusercontent.com/CodenameXXV/tcalendar/refs/heads/main/calendar.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Календар учителя</span><em>2</em></button><button type="button" data-go="s-planner"><img src="https://raw.githubusercontent.com/CodenameXXV/teacher/refs/heads/main/icon.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Планер вчителя</span><em>3</em></button><button type="button" data-go="s-englesson"><img src="https://raw.githubusercontent.com/CodenameXXV/lesson/refs/heads/main/book-mark.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Генератор уроків англійської</span><em>4</em></button><button type="button" data-go="s-voc"><img src="https://raw.githubusercontent.com/CodenameXXV/voc/refs/heads/main/dictionary.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Voc+</span><em>5</em></button><div class="mg">Урок</div><button type="button" data-go="s-notebook"><img src="https://raw.githubusercontent.com/CodenameXXV/date/refs/heads/main/date.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Суперзошит!</span><em>6</em></button><button type="button" data-go="s-ritmo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4H10a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H3.5A1.5 1.5 0 0 1 2 16.5z"/><path d="M22 5.5A1.5 1.5 0 0 0 20.5 4H14a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg><span>Ритмо</span><em>7</em></button><button type="button" data-go="s-reflection"><img src="https://raw.githubusercontent.com/CodenameXXV/ref/refs/heads/main/ref.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Рефлексія уроку</span><em>8</em></button><button type="button" data-go="s-verbs"><img src="https://raw.githubusercontent.com/CodenameXXV/name/refs/heads/main/circle.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Неправильні дієслова</span><em>9</em></button><button type="button" data-go="s-warmup"><img src="https://raw.githubusercontent.com/CodenameXXV/warmup/refs/heads/main/EnWarmUP.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>English WarmUP</span><em>10</em></button><div class="mg">Інтерактив</div><button type="button" data-go="s-roulette"><img src="https://raw.githubusercontent.com/CodenameXXV/random/refs/heads/main/ruletka.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Класна Рулетка</span><em>11</em></button><button type="button" data-go="s-logic"><img src="https://raw.githubusercontent.com/CodenameXXV/logic/refs/heads/main/logic.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Загадки на логіку</span><em>12</em></button><button type="button" data-go="s-pacman"><img src="https://raw.githubusercontent.com/CodenameXXV/warmup/refs/heads/main/EnWarmUP.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Pac-Man English</span><em>13</em></button><button type="button" data-go="s-htime"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Котра година?</span><em>14</em></button><button type="button" data-go="s-wordsearch"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>Пошук слів · Word Search</span><em>15</em></button><button type="button" data-go="s-promptgen"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg><span>Генератор промту для інтерактиву</span><em>16</em></button><div class="mg">Утиліти</div><button type="button" data-go="s-avgcalc"><img src="https://raw.githubusercontent.com/CodenameXXV/tCalc/refs/heads/main/icon-192.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Калькулятор середнього балу</span><em>17</em></button><button type="button" data-go="s-translit"><img src="https://raw.githubusercontent.com/CodenameXXV/name/refs/heads/main/circle.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Транслітерація імені</span><em>18</em></button><button type="button" data-go="s-qr"><img src="https://raw.githubusercontent.com/CodenameXXV/qr/refs/heads/main/imageQR.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Генератор QR кодів</span><em>19</em></button><button type="button" data-go="s-cutout"><img src="https://raw.githubusercontent.com/CodenameXXV/cutout/refs/heads/main/icon.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Видалення фону</span><em>20</em></button><button type="button" data-go="s-fruitsend"><img src="https://raw.githubusercontent.com/CodenameXXV/teacher/refs/heads/main/strawberry.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Fruit Send</span><em>21</em></button><button type="button" data-go="s-sharesite"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>ShareSite</span><em>22</em></button><button type="button" data-go="s-rotate"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/></svg><span>Classroom Rotate</span><em>23</em></button><button type="button" data-go="s-meet"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 5a3.5 3.5 0 0 1 0 6.5M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg><span>Помічник зустрічей Meet</span><em>24</em></button><button type="button" class="x xb" data-go="webinars"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg><span>Вебінари</span></button></div></div>
 <main>
 <section class="ch intro" data-pal="0" data-title="Старт"><div class="pin"><div class="inner">
-<h1 class="ttl">22 сервіси для вчителя</h1>
+<h1 class="ttl">24 сервіси для вчителя</h1>
 <p class="desc">Прокручуйте — кожен сервіс покажемо наживо: що це, навіщо він і як відкрити. Усе працює в браузері, без встановлення.</p>
-<div class="chips" role="group" aria-label="Перейти до групи"><button class="chip" type="button" data-go="s-edusearch">Планування <b>5</b></button><button class="chip" type="button" data-go="s-notebook">Урок <b>5</b></button><button class="chip" type="button" data-go="s-roulette">Інтерактив <b>6</b></button><button class="chip" type="button" data-go="s-avgcalc">Утиліти <b>6</b></button></div>
+<div class="chips" role="group" aria-label="Перейти до групи"><button class="chip" type="button" data-go="s-edusearch">Планування <b>5</b></button><button class="chip" type="button" data-go="s-notebook">Урок <b>5</b></button><button class="chip" type="button" data-go="s-roulette">Інтерактив <b>6</b></button><button class="chip" type="button" data-go="s-avgcalc">Утиліти <b>8</b></button></div>
 <div class="cue"><b></b>Гортайте вниз</div>
 </div></div></section>
-<section class="ch svc" id="s-edusearch" data-g="Планування" data-pal="1" data-n="1" data-title="Educational Search">
+<h3 class="cat">Планування</h3>
+<section class="ch svc cl" id="s-edusearch" data-b="Планування-0" data-g="Планування" data-pal="1" data-n="1" data-title="Educational Search">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Планування</span>
 <h2 class="ttl">Educational Search</h2>
-<p class="desc">Функціональний пошуковик завдань для учнів по різним популярним освітнім сайтам.</p>
+<p class="desc"><span class="dl">Функціональний пошуковик завдань для учнів по різним популярним освітнім сайтам.</span><span class="ds">Пошук завдань для учнів на популярних освітніх сайтах.</span></p>
 <ul class="why"><li style="--k:0">Спрощує роботу з домашніми завданнями</li><li style="--k:1">Пришвидшує пошук завдань</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/EduSearch/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/EduSearch</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/EduSearch/refs/heads/main/search.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: Educational Search" data-src="https://codenamexxv.github.io/EduSearch/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-calendar" data-g="Планування" data-pal="1" data-n="2" data-title="Календар учителя">
+<section class="ch svc cr" id="s-calendar" data-b="Планування-0" data-g="Планування" data-pal="1" data-n="2" data-title="Календар учителя">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Планування</span>
 <h2 class="ttl">Календар учителя</h2>
-<p class="desc">Зручний розклад із хмарною синхронізацією. Плануйте тижні, відстежуйте дзвінки та налаштовуйте паралелі.</p>
+<p class="desc"><span class="dl">Зручний розклад із хмарною синхронізацією. Плануйте тижні, відстежуйте дзвінки та налаштовуйте паралелі.</span><span class="ds">Розклад, тижневі плани та дзвінки з хмарною синхронізацією.</span></p>
 <ul class="why"><li style="--k:0">Допомагає спланувати наперед</li><li style="--k:1">Тримає розклад під контролем</li><li style="--k:2">Зручна структура</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/tcalendar/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/tcalendar</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/tcalendar/refs/heads/main/calendar.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: Календар учителя" data-src="https://codenamexxv.github.io/tcalendar/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-planner" data-g="Планування" data-pal="1" data-n="3" data-title="Планер вчителя">
+<section class="ch svc cl" id="s-planner" data-b="Планування-0" data-g="Планування" data-pal="1" data-n="3" data-title="Планер вчителя">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Планування</span>
 <h2 class="ttl">Планер вчителя</h2>
-<p class="desc">Організуйте навчальний процес: плануйте уроки та структуруйте робочий час.</p>
+<p class="desc"><span class="dl">Організуйте навчальний процес: плануйте уроки та структуруйте робочий час.</span><span class="ds">Плануйте уроки та структуруйте робочий час.</span></p>
 <ul class="why"><li style="--k:0">Допомагає спланувати наперед</li><li style="--k:1">Швидкий доступ до ваших файлів та посилань</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/Planner/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/Planner</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/teacher/refs/heads/main/icon.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: Планер вчителя" data-src="https://codenamexxv.github.io/Planner/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-englesson" data-g="Планування" data-pal="1" data-n="4" data-title="Генератор уроків англійської">
+<section class="ch svc cr" id="s-englesson" data-b="Планування-0" data-g="Планування" data-pal="1" data-n="4" data-title="Генератор уроків англійської">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Планування</span>
 <h2 class="ttl">Генератор уроків англійської</h2>
-<p class="desc">Створюйте структуровані уроки англійської з готовими етапами за допомогою ШІ.</p>
+<p class="desc"><span class="dl">Створюйте структуровані уроки англійської з готовими етапами за допомогою ШІ.</span><span class="ds">Уроки англійської з готовими етапами за допомогою ШІ.</span></p>
 <ul class="why"><li style="--k:0">Розроблено для уроків англійської</li><li style="--k:1">Допомагає спланувати уроки</li><li style="--k:2">Швидко будує великий промт для ШІ</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/lesson/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/lesson</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/lesson/refs/heads/main/book-mark.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: Генератор уроків англійської" data-src="https://codenamexxv.github.io/lesson/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-voc" data-g="Планування" data-pal="1" data-n="5" data-title="Voc+">
+<section class="ch svc cl gap fill" id="s-voc" data-b="Планування-1" data-g="Планування" data-pal="1" data-n="5" data-title="Voc+">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Планування</span>
 <h2 class="ttl">Voc+</h2>
-<p class="desc">Легке створення словника за вашими словами з англійської мови. Автоматичний переклад.</p>
+<p class="desc"><span class="dl">Легке створення словника за вашими словами з англійської мови. Автоматичний переклад.</span><span class="ds">Словник з ваших англійських слів з автоперекладом.</span></p>
 <ul class="why"><li style="--k:0">Розроблено для уроків англійської</li><li style="--k:1">Швидке створення словника за вашими словами</li><li style="--k:2">Працює з ШІ</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/voc/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/voc</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/voc/refs/heads/main/dictionary.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: Voc+" data-src="https://codenamexxv.github.io/voc/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-notebook" data-g="Урок" data-pal="2" data-n="6" data-title="Суперзошит!">
+<h3 class="cat">Урок</h3>
+<section class="ch svc cl" id="s-notebook" data-b="Урок-0" data-g="Урок" data-pal="2" data-n="6" data-title="Суперзошит!">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Урок</span>
 <h2 class="ttl">Суперзошит!</h2>
-<p class="desc">Перший зручний онлайн зошит з величезною кількістю інтуїтивно зрозумілих функцій.</p>
+<p class="desc"><span class="dl">Перший зручний онлайн зошит з величезною кількістю інтуїтивно зрозумілих функцій.</span><span class="ds">Зручний онлайн-зошит із безліччю зрозумілих функцій.</span></p>
 <ul class="why"><li style="--k:0">Наочність на уроці</li><li style="--k:1">Використання вбудованого ШІ</li><li style="--k:2">Зручні інструменти для різного роду уроків</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/date/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/date</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/date/refs/heads/main/date.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: Суперзошит!" data-src="https://codenamexxv.github.io/date/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-ritmo" data-g="Урок" data-pal="2" data-n="7" data-title="Ритмо">
+<section class="ch svc cr" id="s-ritmo" data-b="Урок-0" data-g="Урок" data-pal="2" data-n="7" data-title="Ритмо">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Урок</span>
 <h2 class="ttl">Ритмо</h2>
-<p class="desc">Сайт для читання вголос у класі. Вставляєш текст, задаєш темп у словах за хвилину, тиснеш «Старт», і діти читають разом з екраном.</p>
+<p class="desc"><span class="dl">Сайт для читання вголос у класі. Вставляєш текст, задаєш темп у словах за хвилину, тиснеш «Старт», і діти читають разом з екраном.</span><span class="ds">Читання вголос у класі в заданому темпі разом з екраном.</span></p>
 <ul class="why"><li style="--k:0">4 режими: по одному слову, по кілька слів, по реченнях зі шкалою часу, караоке з підсвіткою</li><li style="--k:1">Темп можна змінювати прямо під час читання</li><li style="--k:2">Світла й темна теми та три мови інтерфейсу: 🇺🇦 🇬🇧 🇩🇪</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/reading/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/reading</span></div>
 <div class="screen"><iframe title="Живий перегляд: Ритмо" data-src="https://codenamexxv.github.io/reading/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-reflection" data-g="Урок" data-pal="2" data-n="8" data-title="Рефлексія уроку">
+<section class="ch svc cl" id="s-reflection" data-b="Урок-0" data-g="Урок" data-pal="2" data-n="8" data-title="Рефлексія уроку">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Урок</span>
 <h2 class="ttl">Рефлексія уроку</h2>
-<p class="desc">Кожен метод — окремий спосіб проаналізувати урок. Вчитель показує — учні відповідають усно або в зошиті.</p>
+<p class="desc"><span class="dl">Кожен метод — окремий спосіб проаналізувати урок. Вчитель показує — учні відповідають усно або в зошиті.</span><span class="ds">Різні методи рефлексії, щоб проаналізувати урок із класом.</span></p>
 <ul class="why"><li style="--k:0">Підходить для рефлексії уроку</li><li style="--k:1">Активно залучає клас</li><li style="--k:2">Швидкий результат за хвилину</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/ref/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/ref</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/ref/refs/heads/main/ref.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: Рефлексія уроку" data-src="https://codenamexxv.github.io/ref/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-verbs" data-g="Урок" data-pal="2" data-n="9" data-title="Неправильні дієслова">
+<section class="ch svc cr" id="s-verbs" data-b="Урок-0" data-g="Урок" data-pal="2" data-n="9" data-title="Неправильні дієслова">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Урок</span>
 <h2 class="ttl">Неправильні дієслова</h2>
-<p class="desc">Повний список неправильних дієслів англійської мови з перекладом, озвучкою і тестами.</p>
+<p class="desc"><span class="dl">Повний список неправильних дієслів англійської мови з перекладом, озвучкою і тестами.</span><span class="ds">Неправильні дієслова з перекладом, озвучкою і тестами.</span></p>
 <ul class="why"><li style="--k:0">Розроблено для уроків англійської</li><li style="--k:1">Швидка довідка під рукою</li><li style="--k:2">Швидкий результат за хвилину</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/verbs.github.io/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/verbs.github.io</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/name/refs/heads/main/circle.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: Неправильні дієслова" data-src="https://codenamexxv.github.io/verbs.github.io/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-warmup" data-g="Урок" data-pal="2" data-n="10" data-title="English WarmUP">
+<section class="ch svc cl gap fill" id="s-warmup" data-b="Урок-1" data-g="Урок" data-pal="2" data-n="10" data-title="English WarmUP">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Урок</span>
 <h2 class="ttl">English WarmUP</h2>
-<p class="desc">Зручна розминка для вашого уроку англійської. Запускається на весь екран.</p>
+<p class="desc"><span class="dl">Зручна розминка для вашого уроку англійської. Запускається на весь екран.</span><span class="ds">Повноекранна розминка для уроку англійської.</span></p>
 <ul class="why"><li style="--k:0">Розроблено для уроків англійської</li><li style="--k:1">Ідеально для введення в мовленнєве середовище</li><li style="--k:2">Цікаво та зручно</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/warmup/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/warmup</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/warmup/refs/heads/main/EnWarmUP.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: English WarmUP" data-src="https://codenamexxv.github.io/warmup/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-roulette" data-g="Інтерактив" data-pal="4" data-n="11" data-title="Класна Рулетка">
+<h3 class="cat">Інтерактив</h3>
+<section class="ch svc cl" id="s-roulette" data-b="Інтерактив-0" data-g="Інтерактив" data-pal="4" data-n="11" data-title="Класна Рулетка">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Інтерактив</span>
 <h2 class="ttl">Класна Рулетка</h2>
-<p class="desc">Рандомний вибір учнів без стресу. Режим соло з барабанною анімацією та генерацією питань ШІ.</p>
+<p class="desc"><span class="dl">Рандомний вибір учнів без стресу. Режим соло з барабанною анімацією та генерацією питань ШІ.</span><span class="ds">Випадковий вибір учнів і генерація питань ШІ.</span></p>
 <ul class="why"><li style="--k:0">Ідеально для розминки класу</li><li style="--k:1">Швидкий результат за хвилину</li><li style="--k:2">Активно залучає клас</li></ul>
 <div class="cta"><a class="btn" href="https://lesson-roulette.vercel.app/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>lesson-roulette.vercel.app/</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/random/refs/heads/main/ruletka.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: Класна Рулетка" data-src="https://lesson-roulette.vercel.app/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-logic" data-g="Інтерактив" data-pal="4" data-n="12" data-title="Загадки на логіку">
+<section class="ch svc cr" id="s-logic" data-b="Інтерактив-0" data-g="Інтерактив" data-pal="4" data-n="12" data-title="Загадки на логіку">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Інтерактив</span>
 <h2 class="ttl">Загадки на логіку</h2>
-<p class="desc">60 загадок — від класичних дитячих питань до складних логічних пасток. Ідеально для розминки.</p>
+<p class="desc"><span class="dl">60 загадок — від класичних дитячих питань до складних логічних пасток. Ідеально для розминки.</span><span class="ds">60 загадок і логічних пасток для розминки.</span></p>
 <ul class="why"><li style="--k:0">Ідеально для розминки класу</li><li style="--k:2">Зручно та швидко користуватися</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/logic/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/logic</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/logic/refs/heads/main/logic.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: Загадки на логіку" data-src="https://codenamexxv.github.io/logic/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-pacman" data-g="Інтерактив" data-pal="4" data-n="13" data-title="Pac-Man English">
+<section class="ch svc cl" id="s-pacman" data-b="Інтерактив-0" data-g="Інтерактив" data-pal="4" data-n="13" data-title="Pac-Man English">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Інтерактив</span>
 <h2 class="ttl">Pac-Man English</h2>
-<p class="desc">Повторення матеріалу у форматі гри: Pac-Man гра з вбудованою вікториною.</p>
+<p class="desc"><span class="dl">Повторення матеріалу у форматі гри: Pac-Man гра з вбудованою вікториною.</span><span class="ds">Повторення матеріалу у грі Pac-Man з вікториною.</span></p>
 <ul class="why"><li style="--k:0">Розроблено для уроків англійської</li><li style="--k:2">Формат гри — учні залюбки включаються</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/pacman/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/pacman</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/warmup/refs/heads/main/EnWarmUP.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: Pac-Man English" data-src="https://codenamexxv.github.io/pacman/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-htime" data-g="Інтерактив" data-pal="4" data-n="14" data-title="Котра година?">
+<section class="ch svc cr" id="s-htime" data-b="Інтерактив-0" data-g="Інтерактив" data-pal="4" data-n="14" data-title="Котра година?">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Інтерактив</span>
 <h2 class="ttl">Котра година?</h2>
-<p class="desc">Інтерактивний тренажер для вивчення часу: встановіть час на стрілковому або цифровому годиннику та дізнайтеся, як його називають англійською, українською і німецькою мовами. Є озвучення, правила і режим перевірки.</p>
+<p class="desc"><span class="dl">Інтерактивний тренажер для вивчення часу: встановіть час на стрілковому або цифровому годиннику та дізнайтеся, як його називають англійською, українською і німецькою мовами. Є озвучення, правила і режим перевірки.</span><span class="ds">Вчимо час англійською, українською та німецькою.</span></p>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/htime/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/htime</span></div>
 <div class="screen"><iframe title="Живий перегляд: Котра година?" data-src="https://codenamexxv.github.io/htime/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-wordsearch" data-g="Інтерактив" data-pal="4" data-n="15" data-title="Пошук слів · Word Search">
+<section class="ch svc cl gap fill" id="s-wordsearch" data-b="Інтерактив-1" data-g="Інтерактив" data-pal="4" data-n="15" data-title="Пошук слів · Word Search">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Інтерактив</span>
 <h2 class="ttl">Пошук слів · Word Search</h2>
-<p class="desc">Безкоштовна навчальна гра для уроків: вчитель вставляє власний список слів, гра будується автоматично, а потім ним можна поділитися з учнями одним посиланням.</p>
+<p class="desc"><span class="dl">Безкоштовна навчальна гра для уроків: вчитель вставляє власний список слів, гра будується автоматично, а потім ним можна поділитися з учнями одним посиланням.</span><span class="ds">Пошук слів із вашого списку, доступний учням за посиланням.</span></p>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/wordsearch/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/wordsearch</span></div>
 <div class="screen"><iframe title="Живий перегляд: Пошук слів · Word Search" data-src="https://codenamexxv.github.io/wordsearch/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-promptgen" data-g="Інтерактив" data-pal="4" data-n="16" data-title="Генератор промту для інтерактиву">
+<section class="ch svc cr gap fill" id="s-promptgen" data-b="Інтерактив-1" data-g="Інтерактив" data-pal="4" data-n="16" data-title="Генератор промту для інтерактиву">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Інтерактив</span>
 <h2 class="ttl">Генератор промту для інтерактиву</h2>
-<p class="desc">Заповніть форму — отримайте готовий промт для генерації навчального інтерактиву.</p>
+<p class="desc"><span class="dl">Заповніть форму — отримайте готовий промт для генерації навчального інтерактиву.</span><span class="ds">Готовий промт для навчального інтерактиву з форми.</span></p>
 <ul class="why"><li style="--k:0">Пише великий промт за вас</li><li style="--k:1">Ви створюєте ігри та інтерактивні завдання за вашим матеріалом як справжній програміст!</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/interactive/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/interactive</span></div>
 <div class="screen"><iframe title="Живий перегляд: Генератор промту для інтерактиву" data-src="https://codenamexxv.github.io/interactive/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-avgcalc" data-g="Утиліти" data-pal="3" data-n="17" data-title="Калькулятор середнього балу">
+<h3 class="cat">Утиліти</h3>
+<section class="ch svc cl" id="s-avgcalc" data-b="Утиліти-0" data-g="Утиліти" data-pal="3" data-n="17" data-title="Калькулятор середнього балу">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Утиліти</span>
 <h2 class="ttl">Калькулятор середнього балу</h2>
-<p class="desc">Швидко розраховуйте середній бал учнів. Простий та зручний інтерфейс.</p>
+<p class="desc"><span class="dl">Швидко розраховуйте середній бал учнів. Простий та зручний інтерфейс.</span><span class="ds">Швидкий і простий розрахунок середнього бала учнів.</span></p>
 <ul class="why"><li style="--k:0">Зручно рахувати бали</li><li style="--k:1">Знімає рутину з адмінроботи</li><li style="--k:2">Швидкий результат за хвилину</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/tCalc/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/tCalc</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/tCalc/refs/heads/main/icon-192.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: Калькулятор середнього балу" data-src="https://codenamexxv.github.io/tCalc/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-translit" data-g="Утиліти" data-pal="3" data-n="18" data-title="Транслітерація імені">
+<section class="ch svc cr" id="s-translit" data-b="Утиліти-0" data-g="Утиліти" data-pal="3" data-n="18" data-title="Транслітерація імені">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Утиліти</span>
 <h2 class="ttl">Транслітерація імені</h2>
-<p class="desc">Онлайн-інструмент для транслітерації прізвища й імені: англійська, німецька мови.</p>
+<p class="desc"><span class="dl">Онлайн-інструмент для транслітерації прізвища й імені: англійська, німецька мови.</span><span class="ds">Транслітерація імені та прізвища англійською й німецькою.</span></p>
 <ul class="why"><li style="--k:0">Згідно стандартів: за постановою КМУ від 27 січня 2010 р. № 55</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/name/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/name</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/name/refs/heads/main/circle.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: Транслітерація імені" data-src="https://codenamexxv.github.io/name/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-qr" data-g="Утиліти" data-pal="3" data-n="19" data-title="Генератор QR кодів">
+<section class="ch svc cl" id="s-qr" data-b="Утиліти-0" data-g="Утиліти" data-pal="3" data-n="19" data-title="Генератор QR кодів">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Утиліти</span>
 <h2 class="ttl">Генератор QR кодів</h2>
-<p class="desc">Безкоштовний генератор QR кодів з можливістю додати логотип та налаштувати стиль.</p>
+<p class="desc"><span class="dl">Безкоштовний генератор QR кодів з можливістю додати логотип та налаштувати стиль.</span><span class="ds">QR-коди з логотипом і власним стилем, безкоштовно.</span></p>
 <ul class="why"><li style="--k:0">Безкоштовно назавжди</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/qr/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/qr</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/qr/refs/heads/main/imageQR.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: Генератор QR кодів" data-src="https://codenamexxv.github.io/qr/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-cutout" data-g="Утиліти" data-pal="3" data-n="20" data-title="Видалення фону">
+<section class="ch svc cr" id="s-cutout" data-b="Утиліти-0" data-g="Утиліти" data-pal="3" data-n="20" data-title="Видалення фону">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Утиліти</span>
 <h2 class="ttl">Видалення фону</h2>
-<p class="desc">Безкоштовний сервіс із ШІ для легкого видалення фону ваших зображень прямо у браузері.</p>
+<p class="desc"><span class="dl">Безкоштовний сервіс із ШІ для легкого видалення фону ваших зображень прямо у браузері.</span><span class="ds">Видалення фону зображень за допомогою ШІ у браузері.</span></p>
 <ul class="why"><li style="--k:0">Використання ШІ</li><li style="--k:1">Працює із вашими зображеннями</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/cutout/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/cutout</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/cutout/refs/heads/main/icon.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: Видалення фону" data-src="https://codenamexxv.github.io/cutout/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-fruitsend" data-g="Утиліти" data-pal="3" data-n="21" data-title="Fruit Send">
+<section class="ch svc cl gap" id="s-fruitsend" data-b="Утиліти-1" data-g="Утиліти" data-pal="3" data-n="21" data-title="Fruit Send">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Утиліти</span>
 <h2 class="ttl">Fruit Send</h2>
-<p class="desc">Швидка peer-to-peer передача файлів без хмари. Ніяких реєстрацій — просто посилання.</p>
+<p class="desc"><span class="dl">Швидка peer-to-peer передача файлів без хмари. Ніяких реєстрацій — просто посилання.</span><span class="ds">Передача файлів за посиланням без хмари та реєстрації.</span></p>
 <ul class="why"><li style="--k:0">Швидка передача файлів</li><li style="--k:1">Працює з будь якого пристрою через браузер та мережу Wi-fi</li></ul>
 <div class="cta"><a class="btn" href="https://fruitsend.netlify.app/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>fruitsend.netlify.app</span></div>
 <div class="screen"><img class="ph" src="https://raw.githubusercontent.com/CodenameXXV/teacher/refs/heads/main/strawberry.png" alt="" onerror="this.remove()"><iframe title="Живий перегляд: Fruit Send" data-src="https://fruitsend.netlify.app/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
 </div></div></section>
-<section class="ch svc" id="s-sharesite" data-g="Утиліти" data-pal="3" data-n="22" data-title="ShareSite">
+<section class="ch svc cr gap" id="s-sharesite" data-b="Утиліти-1" data-g="Утиліти" data-pal="3" data-n="22" data-title="ShareSite">
 <div class="pin"><div class="inner">
 <div class="txt"><span class="tag">Утиліти</span>
 <h2 class="ttl">ShareSite</h2>
-<p class="desc">Швидко діліться посиланнями з учнями на ваших уроках інформатики.</p>
+<p class="desc"><span class="dl">Швидко діліться посиланнями з учнями на ваших уроках інформатики.</span><span class="ds">Швидко діліться посиланнями з учнями на уроках.</span></p>
 <ul class="why"><li style="--k:0">Швидко ділитися посиланнями, текстом чи YouTube відео з вашими учнями на уроці у класі</li><li style="--k:1">Різні варіанти зворотнього зв'язку</li></ul>
 <div class="cta"><a class="btn" href="https://codenamexxv.github.io/ShareSite/" target="_blank" rel="noopener">Відкрити сервіс</a><button class="btn ghost try" type="button" aria-pressed="false">Спробувати тут</button></div></div>
 <div class="dev"><div class="bar"><i></i><i></i><i></i><span>codenamexxv.github.io/ShareSite</span></div>
 <div class="screen"><iframe title="Живий перегляд: ShareSite" data-src="https://codenamexxv.github.io/ShareSite/" tabindex="-1" allow="clipboard-write; fullscreen; autoplay 'none'"></iframe></div></div>
+</div></div></section>
+<section class="ch svc cl" id="s-rotate" data-b="Утиліти-1" data-g="Утиліти" data-pal="3" data-n="23" data-title="Classroom Rotate">
+<div class="pin"><div class="inner">
+<div class="txt"><span class="tag">Утиліти</span>
+<h2 class="ttl">Classroom Rotate</h2>
+<p class="desc"><span class="dl">Розширення для Chrome: повертайте, масштабуйте й переміщуйте фото учнівських робіт під час перевірки в Google Classroom.</span><span class="ds">Переверніть фото при перевірці.</span></p>
+<ul class="why"><li style="--k:0">Поворот фото в один клік</li><li style="--k:1">Клавіші R та Shift+R</li></ul>
+<div class="cta"><a class="btn" href="https://chromewebstore.google.com/detail/classroom-rotate/dmhgpcmeodoegfbpmihmfapaephcnkbc" target="_blank" rel="noopener">Встановити розширення</a></div></div>
+<div class="dev"><div class="bar"><i></i><i></i><i></i><span>chromewebstore.google.com</span></div>
+<div class="screen"><a class="ext" href="https://chromewebstore.google.com/detail/classroom-rotate/dmhgpcmeodoegfbpmihmfapaephcnkbc" target="_blank" rel="noopener" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/></svg><b>Classroom Rotate</b></a></div></div>
+</div></div></section>
+<section class="ch svc cr" id="s-meet" data-b="Утиліти-1" data-g="Утиліти" data-pal="3" data-n="24" data-title="Помічник зустрічей Meet">
+<div class="pin"><div class="inner">
+<div class="txt"><span class="tag">Утиліти</span>
+<h2 class="ttl">Помічник зустрічей Meet</h2>
+<p class="desc"><span class="dl">Розширення для Chrome: показує список присутніх на зустрічі Google Meet без організатора та дає швидко його скопіювати.</span><span class="ds">Аналітика присутності та зручні інструменти Meet.</span></p>
+<ul class="why"><li style="--k:0">Список учнів в один клік</li><li style="--k:1">Швидке копіювання</li></ul>
+<div class="cta"><a class="btn" href="https://chromewebstore.google.com/detail/%D0%BF%D0%BE%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%BA-%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D1%87%D0%B5%D0%B9-meet/aldgofdmfbfkmjjekkfgmlfohonamcff" target="_blank" rel="noopener">Встановити розширення</a></div></div>
+<div class="dev"><div class="bar"><i></i><i></i><i></i><span>chromewebstore.google.com</span></div>
+<div class="screen"><a class="ext" href="https://chromewebstore.google.com/detail/%D0%BF%D0%BE%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%BA-%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D1%87%D0%B5%D0%B9-meet/aldgofdmfbfkmjjekkfgmlfohonamcff" target="_blank" rel="noopener" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 5a3.5 3.5 0 0 1 0 6.5M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg><b>Помічник зустрічей Meet</b></a></div></div>
 </div></div></section>
 <section class="ch outro" data-pal="3" data-title="Кінець"><div class="pin"><div class="inner">
 <h2 class="ttl">Знайшли свій інструмент?</h2>
@@ -527,12 +680,13 @@ body.jump main{opacity:0;transition-duration:.16s}
 <button class="totop" id="toTop" type="button" aria-label="На початок" tabindex="-1"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg></i>На початок</button>
 <script>
 (function(){
- const chs=[...document.querySelectorAll('.ch')],N=chs.length,TOTAL=22;
+ const chs=[...document.querySelectorAll('.ch')],N=chs.length,TOTAL=24;
  const dots=[...document.querySelectorAll('#rail .dots button')],items=[...document.querySelectorAll('#mnav .menu button[data-go]:not(.x)')],menu=document.querySelector('#mnav .menu');
  const PAL=[[[1,.48,.35],[1,.7,.42],[.48,.29,.84]],[[.18,.82,.77],[.96,.91,.38],[.23,.51,.96]],[[1,.35,.85],[.48,.21,.96],[.16,.07,.44]],[[.04,.1,.29],[.23,.17,.69],[.04,.04,.1]],[[.2,.85,.45],[.96,.85,.3],[.04,.24,.18]]];
  const sm=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)},lerp=(a,b,t)=>a+(b-a)*t;
  document.querySelectorAll('.ttl').forEach(h=>{h.setAttribute('aria-label',h.textContent);
   h.innerHTML=h.textContent.trim().split(/\s+/).map((w,k)=>`<span class="w" aria-hidden="true"><i style="--k:${k}">${w}</i></span>`).join('');});
+ const quad={matches:false},screenOf=el=>{const n=+el.dataset.n;return quad.matches&&n?chs[chs.indexOf(el)-(n-1)%4]:el;};
  const S={c:[[1,.5,.4],[1,.7,.4],[.5,.3,.8]]},sky=document.getElementById('sky');
  function scaleFrames(){const land=matchMedia('(max-height:560px) and (min-width:560px)').matches,mob=innerWidth<=820&&!land,vw=land?800:mob?600:1280,vh=land?500:mob?450:800;document.querySelectorAll('.screen').forEach(s=>{s.style.setProperty('--vw',vw+'px');s.style.setProperty('--vh',vh+'px');s.style.setProperty('--s',(s.clientWidth/vw).toFixed(4));});}
  document.querySelectorAll('.screen iframe').forEach(f=>f.addEventListener('load',()=>{if(f.getAttribute('src'))f.classList.add('ok');}));
@@ -540,8 +694,8 @@ body.jump main{opacity:0;transition-duration:.16s}
  function update(){
   const vh=innerHeight,rs=chs.map(el=>el.getBoundingClientRect()),sh=document.documentElement.scrollHeight,sy=scrollY;let idx=0,q=0;
   chs.forEach((el,i)=>{
-   const r=rs[i],qq=Math.min(1,Math.max(0,(vh-r.top)/(vh*.85)));
-   if(r.bottom>-vh&&r.top<vh*2){el.style.setProperty('--q',qq.toFixed(4));el.style.setProperty('--x',(i<N-1?Math.min(1,Math.max(0,-r.top/(vh*.9))):0).toFixed(4));el.style.setProperty('--f',Math.max(0,1-Math.abs((r.top+r.height/2-vh/2)/vh)*2.2).toFixed(3));el.style.setProperty('--p',Math.max(-1,Math.min(1,(r.top+r.height/2-vh/2)/vh)).toFixed(4));}el.classList.toggle('on',r.top<vh*.5&&r.bottom>vh*.5);
+   const n4=quad.matches&&el.dataset.n,top=n4?screenOf(el).getBoundingClientRect().top:rs[i].top,r=n4?{top,bottom:top+vh,height:vh}:rs[i],qq=Math.min(1,Math.max(0,(vh-r.top)/(vh*.85)));
+   if(r.bottom>-vh&&r.top<vh*2){el.style.setProperty('--q',qq.toFixed(4));el.style.setProperty('--x',(i<N-1?Math.min(1,Math.max(0,-r.top/(vh*.9))):0).toFixed(4));el.style.setProperty('--f',Math.max(0,1-Math.abs((r.top+r.height/2-vh/2)/vh)*2.2).toFixed(3));el.style.setProperty('--p',Math.max(-1,Math.min(1,(r.top+r.height/2-vh/2)/vh)).toFixed(4));}el.classList.toggle('on',n4?r.top<vh*.5&&r.top>=-vh*.5:r.top<vh*.5&&r.bottom>vh*.5);
    if(r.top<=1)idx=i;
   });
   prog.style.transform='scaleX('+(sy/Math.max(1,sh-vh)).toFixed(4)+')';
@@ -549,8 +703,8 @@ body.jump main{opacity:0;transition-duration:.16s}
   const a=PAL[+chs[idx].dataset.pal],b=PAL[+chs[Math.min(idx+1,N-1)].dataset.pal],m=idx<N-1?sm(.2,1,q):0;
   for(let k=0;k<3;k++)for(let j=0;j<3;j++)S.c[k][j]=lerp(a[k][j],b[k][j],m);
   sky.style.setProperty('--g1','rgba('+S.c[0].map(v=>Math.round(v*255))+',.2)');sky.style.setProperty('--g2','rgba('+S.c[2].map(v=>Math.round(v*255))+',.17)');
-  const cur=chs[Math.min(N-1,idx+(q>.5&&idx<N-1?1:0))],n=+cur.dataset.n||0;
-  dots.forEach((d,i)=>d.classList.toggle('on',i+1===n));items.forEach((d,i)=>d.classList.toggle('on',i+1===n));
+  const cur=chs[Math.min(N-1,idx+(q>.5&&idx<N-1?1:0))],svc=chs.filter(c=>c.dataset.n);
+  [dots,items].forEach(list=>list.forEach((d,i)=>d.classList.toggle('on',svc[i]===cur)));
  }
  function centerMenu(){const a=menu.querySelector('button.on');if(a)menu.scrollTop=a.offsetTop-menu.clientHeight/2+a.offsetHeight/2;}
  const mnav=document.getElementById('mnav'),mbtn=document.getElementById('mbtn');
@@ -568,64 +722,9 @@ body.jump main{opacity:0;transition-duration:.16s}
  mback.addEventListener('touchmove',e=>e.preventDefault(),{passive:false});
  addEventListener('keydown',e=>{if(e.key==='Escape'&&mnav.classList.contains('open'))setMenu(false,true)});
  const root=document.documentElement;let anim=0;
- let wrun=false,wt=0,wid=0,wl=0,tpad=0;
- function wstop(){wrun=false;cancelAnimationFrame(wid);}
- function stop(){cancelAnimationFrame(anim);wstop();root.classList.remove('flying');}
+ function stop(){cancelAnimationFrame(anim);root.classList.remove('flying');}
  ['touchstart','mousedown'].forEach(ev=>addEventListener(ev,stop,{passive:true}));
- function wtick(t){
-  const dt=Math.min(64,Math.max(1,t-wl)),cur=scrollY,d=wt-cur;wl=t;
-  if(Math.abs(d)<1.5){scrollTo(0,wt);wstop();root.classList.remove('flying');return;}
-  let st=d*(1-Math.exp(-dt/120));if(Math.abs(st)<1)st=Math.sign(d);
-  scrollTo(0,cur+st);
-  wid=requestAnimationFrame(wtick);
- }
-const fine=matchMedia('(hover:hover) and (pointer:fine)'),aboutEl=document.getElementById('about');
- const pages=[...document.querySelectorAll('.ch,.web')],PN=pages.length;
- let busyUntil=0,lastT=0,lastA=0;
- function curPage(){let i=0;pages.forEach((el,k)=>{if(el.getBoundingClientRect().top<=innerHeight*.5)i=k});return i}
- function isTall(el){return el.offsetHeight>innerHeight+40}
- function pageTarget(d){
-  const i=curPage(),el=pages[i],top=el.offsetTop,off=scrollY-top;
-  if(d>0){
-   if(isTall(el)&&scrollY+innerHeight<top+el.offsetHeight-8)return null;
-   return i<PN-1?pages[i+1].offsetTop:null;
-  }
-  if(off>8)return isTall(el)?null:top;
-  if(i===0)return null;
-  const pv=pages[i-1];
-  return isTall(pv)?pv.offsetTop+pv.offsetHeight-innerHeight:pv.offsetTop;
- }
- window.pageStep=function(d,e){
-  if(mnav.classList.contains('open')||aboutEl.classList.contains('open'))return false;
-  const t=pageTarget(d);
-  if(t===null)return false;
-  e.preventDefault();
-  navTo(t,700);
-  return true;
- };
- addEventListener('wheel',e=>{
-  if(!fine.matches||e.ctrlKey||e.defaultPrevented)return;
-  const dy=e.deltaMode===1?e.deltaY*40:e.deltaMode===2?e.deltaY*innerHeight:e.deltaY;
-  if(Math.abs(e.deltaX)>Math.abs(e.deltaY)||Math.abs(dy)<1)return;
-  if(e.target.closest&&e.target.closest('.menu,.abs,.dev.live'))return;
-  if(mnav.classList.contains('open')||aboutEl.classList.contains('open'))return;
-  const now=performance.now(),a=Math.abs(dy),gap=now-lastT,prevA=lastA;
-  lastT=now;lastA=a;
-  if(now<busyUntil){e.preventDefault();return;}
-  const t=pageTarget(dy>0?1:-1);
-  if(t!==null){
-   e.preventDefault();wstop();
-   if(a<3||!(gap>110||a>prevA*1.4+10))return;
-   busyUntil=now+navTo(t,700)+60;
-   return;
-  }
-  if(e.deltaMode===0&&(!Number.isInteger(e.deltaY)||a<50))tpad=now;
-  if(e.deltaMode===0&&now-tpad<300)return;
-  e.preventDefault();
-  cancelAnimationFrame(anim);
-  if(!wrun){wt=scrollY;wrun=true;wl=now;root.classList.add('flying');wid=requestAnimationFrame(wtick);}
-  wt=Math.max(0,Math.min(root.scrollHeight-innerHeight,wt+dy));
- },{passive:false});
+ window.blockTop=el=>matchMedia('(min-width:1100px) and (min-height:600px)').matches?document.querySelector(`.svc[data-b="${el.dataset.b}"]`).offsetTop-136:el.offsetTop-(innerWidth>820?76:0);
  window.navTo=function(y,len){
   stop();
   y=Math.max(0,Math.min(root.scrollHeight-innerHeight,Math.round(y)));
@@ -649,8 +748,8 @@ const fine=matchMedia('(hover:hover) and (pointer:fine)'),aboutEl=document.getEl
   b.blur();setMenu(false,false);
   const g=b.dataset.go;
   if(g==='top'){navTo(0);return;}
-  const el=document.getElementById(g);
-  navTo(el.classList.contains('ch')?el.offsetTop:el.offsetTop-20);}));
+  const el=screenOf(document.getElementById(g));
+  navTo(el.classList.contains('svc')?blockTop(el):el.classList.contains('ch')?el.offsetTop:el.offsetTop-20);}));
  document.querySelectorAll('.try').forEach(b=>b.addEventListener('click',()=>{
   const dev=b.closest('.svc').querySelector('.dev'),on=dev.classList.toggle('live');
   const fr=dev.querySelector('iframe');
@@ -691,14 +790,6 @@ const fine=matchMedia('(hover:hover) and (pointer:fine)'),aboutEl=document.getEl
  for(let k=0;k<4;k++)nextFrame();
 })();
 
-(function(){
- if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
- addEventListener('keydown',e=>{
-  if(e.altKey||e.ctrlKey||e.metaKey)return;
-  const t=e.target,tag=t&&t.tagName;if(/INPUT|TEXTAREA|SELECT|IFRAME|BUTTON|A/.test(tag)||(t&&t.isContentEditable))return;
-  const dn=['ArrowDown','PageDown'].includes(e.key)||(e.key===' '&&!e.shiftKey),up=['ArrowUp','PageUp'].includes(e.key)||(e.key===' '&&e.shiftKey);
-  if(dn||up)pageStep(dn?1:-1,e)});
-})();
 (function(){var h=document.querySelector('.hud');if(!h)return;function f(){var o=(window.scrollY||document.documentElement.scrollTop)>40;h.classList.toggle('sc',o);document.body.classList.toggle('sc',o)}addEventListener('scroll',f,{passive:true});f()})();
 (function(){var m=document.getElementById('about'),b=document.getElementById('aboutBtn'),x=document.getElementById('abX');if(!m||!b)return;
 function open(){m.classList.add('open');m.setAttribute('aria-hidden','false');document.documentElement.style.overflow='hidden';x.focus()}
@@ -710,6 +801,117 @@ addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains
 function f(){var d=document.documentElement,end=(window.scrollY||d.scrollTop)+innerHeight>=d.scrollHeight-60&&d.scrollHeight>innerHeight*1.5;b.classList.toggle('show',end);b.tabIndex=end?0:-1}
 addEventListener('scroll',f,{passive:true});addEventListener('resize',f);
 b.addEventListener('click',function(){b.blur();navTo(0)});f()})();
+</script>
+<script>
+(function(){
+ const q=document.getElementById('q'),list=document.getElementById('flist'),cards=[...document.querySelectorAll('main>.svc')];
+ const norm=t=>t.toLowerCase().replace(/[’ʼ`]/g,"'").trim();
+ let data=[];
+ const read=()=>{data=cards.map(el=>({el,name:el.dataset.title,short:el.querySelector('.ds').textContent,text:norm(el.dataset.title+' '+el.querySelector('.txt').textContent)}));};
+ let found=[],sel=0;
+ function pick(el){
+  cards.forEach(c=>c.classList.toggle('picked',c===el));
+  document.body.classList.toggle('pick',!!el);
+ }
+ function mark(){
+  list.querySelectorAll('button').forEach((b,i)=>b.classList.toggle('sel',i===sel));
+  const b=list.querySelectorAll('button')[sel];
+  if(b)b.scrollIntoView({block:'nearest'});
+ }
+ function choose(d){
+  list.hidden=true;q.value='';q.blur();pick(d.el);
+  navTo(blockTop(d.el));
+ }
+ function render(){
+  read();
+  const words=norm(q.value).split(/\s+/).filter(Boolean);
+  list.textContent='';sel=0;
+  list.hidden=!words.length;
+  found=words.length?data.filter(d=>words.every(w=>d.text.includes(w))).sort((a,b)=>norm(b.name).includes(words[0])-norm(a.name).includes(words[0])):[];
+  found.forEach(d=>{
+   const b=document.createElement('button'),t=document.createElement('small');
+   b.type='button';b.textContent=d.name;t.textContent=d.short;b.append(t);
+   b.addEventListener('click',e=>{e.stopPropagation();choose(d);});
+   list.append(b);
+  });
+  if(words.length&&!found.length){const m=document.createElement('p');m.textContent='Нічого не знайдено. Спробуйте інше слово.';list.append(m);}
+  mark();
+ }
+ q.addEventListener('input',render);
+ q.addEventListener('focus',render);
+ q.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){q.value='';render();q.blur();return;}
+  if(!found.length)return;
+  if(e.key==='Enter'){e.preventDefault();choose(found[sel]);}
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+found.length)%found.length;mark();}
+ });
+ document.addEventListener('click',e=>{
+  if(e.target.closest('.find'))return;
+  list.hidden=true;
+  const go=e.target.closest('.menu [data-go],.dots [data-go]');
+  pick(go?document.querySelector('main>.svc#'+go.dataset.go):e.target.closest('main>.svc'));
+ });
+ addEventListener('keydown',e=>{if(e.key==='Escape')pick(null);});
+ const unpick=e=>{if(!(e.target.closest&&e.target.closest('.find,.menu,.ab')))pick(null);};
+ addEventListener('wheel',unpick,{passive:true});
+ addEventListener('touchmove',unpick,{passive:true});
+ addEventListener('keydown',e=>{if(['ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' '].includes(e.key))unpick(e);});
+ addEventListener('mousedown',e=>{if(e.clientX>=document.documentElement.clientWidth)pick(null);});
+})();
+</script>
+<script>
+(function(){
+ const EN={"24 сервіси для вчителя — Ігор Сергійович": "24 tools for teachers — Ihor Serhiiovych", "Ігор Сергійович": "Ihor Serhiiovych", "Telegram-канал": "Telegram channel", "Пошук за назвою або описом": "Search by name or description", "Пошук сервісів": "Search tools", "Сервіси": "Tools", "Закрити": "Close", "Педагог · розробник освітніх цифрових інструментів": "Educator · developer of digital tools for education", "Український педагог, учитель інформатики та англійської мови, розробник освітніх цифрових інструментів, дослідник штучного інтелекту в освіті та спікер освітніх заходів.": "Ukrainian educator, teacher of computer science and English, developer of digital tools for education, researcher of AI in education and speaker at educational events.", "Поєднує традиційну педагогіку з практичним використанням сучасних технологій.": "Combines traditional pedagogy with the practical use of modern technology.", "Основні напрями діяльності": "Main areas of work", "Розробник «Суперзошита»": "Developer of “SuperNotebook”", "Автор безкоштовного цифрового зошита для навчання, який поєднує письмо, малювання, інтерактивні інструменти, спільну роботу та можливості ШІ.": "Author of a free digital notebook for learning that combines writing, drawing, interactive tools, collaboration and AI features.", "Популяризатор ШІ в освіті": "Promoting AI in education", "Проводить вебінари, майстер-класи та практичні інтенсиви для педагогів, демонструючи використання штучного інтелекту в навчанні.": "Runs webinars, workshops and hands-on intensives for teachers, showing how to use artificial intelligence in teaching.", "Педагогічна діяльність": "Teaching", "Учасник фінального етапу першого туру всеукраїнського конкурсу «Учитель року — 2026» у номінації «Англійська мова», де посів четверте місце.": "Finalist of the first round of the all-Ukrainian “Teacher of the Year 2026” competition in the English category, where he placed fourth.", "Досягнення та визнання": "Achievements and recognition", "Переможець тематичної номінації «Штучний інтелект в освіті» міжнародної виставки «Сучасні заклади освіти — 2025».": "Winner of the “AI in Education” category at the international exhibition “Modern Educational Institutions 2025”.", "Автор освітніх матеріалів і вебінарів на платформі «На Урок».": "Author of teaching materials and webinars on the “Na Urok” platform.", "Спікер освітніх заходів видавництва «Ранок» та інших освітніх організацій.": "Speaker at educational events by Ranok Publishing and other educational organisations.", "Розробник власних цифрових сервісів для вчителів.": "Developer of his own digital tools for teachers.", "Автор дослідницьких і практичних напрацювань щодо використання ШІ в освіті.": "Author of research and practical work on using AI in education.", "Публічна діяльність": "Public activity", "Робота отримала висвітлення в українських медіа:": "The work has been covered by Ukrainian media:", "Цукр": "Tsukr", "Підсумок": "Summary", "Педагогіка": "Pedagogy", "— викладання інформатики й англійської мови": "— teaching computer science and English", "Технології": "Technology", "— розробка цифрових освітніх продуктів": "— developing digital educational products", "Інновації": "Innovation", "— впровадження штучного інтелекту в роботу вчителя": "— bringing artificial intelligence into teachers’ work", "Це не просто вчитель, який розповідає колегам про нові технології. Це вчитель, який сам створює продукти, якими можуть користуватися інші педагоги.": "This is not just a teacher who tells colleagues about new technology. This is a teacher who builds products that other educators can use.", "Telegram-блог": "Telegram blog", "Зв’язатися": "Get in touch", "Календар учителя": "Teacher’s Calendar", "Планер вчителя": "Teacher’s Planner", "Генератор уроків англійської": "English Lesson Generator", "Суперзошит!": "SuperNotebook!", "Ритмо": "Rhythmo", "Рефлексія уроку": "Lesson Reflection", "Неправильні дієслова": "Irregular Verbs", "Класна Рулетка": "Class Roulette", "Загадки на логіку": "Logic Riddles", "Котра година?": "What Time Is It?", "Пошук слів · Word Search": "Word Search", "Генератор промту для інтерактиву": "Interactive Prompt Generator", "Калькулятор середнього балу": "Average Grade Calculator", "Транслітерація імені": "Name Transliteration", "Генератор QR кодів": "QR Code Generator", "Видалення фону": "Background Remover", "Помічник зустрічей Meet": "Meet Helper", "Список сервісів": "List of tools", "Усі сервіси": "All tools", "Початок": "Top", "Планування": "Planning", "Урок": "Lesson", "Інтерактив": "Interactive", "Утиліти": "Utilities", "Вебінари": "Webinars", "Старт": "Start", "24 сервіси для вчителя": "24 tools for teachers", "Прокручуйте — кожен сервіс покажемо наживо: що це, навіщо він і як відкрити. Усе працює в браузері, без встановлення.": "Scroll to see each tool live: what it is, what it’s for and how to open it. Everything runs in the browser, with no installation.", "Перейти до групи": "Jump to group", "Гортайте вниз": "Scroll down", "Функціональний пошуковик завдань для учнів по різним популярним освітнім сайтам.": "A handy search for student tasks across popular educational websites.", "Пошук завдань для учнів на популярних освітніх сайтах.": "Find student tasks on popular educational sites.", "Спрощує роботу з домашніми завданнями": "Makes homework easier to manage", "Пришвидшує пошук завдань": "Speeds up finding tasks", "Відкрити сервіс": "Open tool", "Спробувати тут": "Try it here", "Живий перегляд: Educational Search": "Live preview: Educational Search", "Зручний розклад із хмарною синхронізацією. Плануйте тижні, відстежуйте дзвінки та налаштовуйте паралелі.": "A convenient timetable with cloud sync. Plan your weeks, track bells and set up class groups.", "Розклад, тижневі плани та дзвінки з хмарною синхронізацією.": "Timetable, weekly plans and bells with cloud sync.", "Допомагає спланувати наперед": "Helps you plan ahead", "Тримає розклад під контролем": "Keeps your timetable under control", "Зручна структура": "Clear structure", "Живий перегляд: Календар учителя": "Live preview: Teacher’s Calendar", "Організуйте навчальний процес: плануйте уроки та структуруйте робочий час.": "Organise your teaching: plan lessons and structure your working time.", "Плануйте уроки та структуруйте робочий час.": "Plan lessons and structure your working time.", "Швидкий доступ до ваших файлів та посилань": "Quick access to your files and links", "Живий перегляд: Планер вчителя": "Live preview: Teacher’s Planner", "Створюйте структуровані уроки англійської з готовими етапами за допомогою ШІ.": "Create structured English lessons with ready-made stages using AI.", "Уроки англійської з готовими етапами за допомогою ШІ.": "English lessons with ready-made stages, powered by AI.", "Розроблено для уроків англійської": "Designed for English lessons", "Допомагає спланувати уроки": "Helps you plan lessons", "Швидко будує великий промт для ШІ": "Quickly builds a detailed AI prompt", "Живий перегляд: Генератор уроків англійської": "Live preview: English Lesson Generator", "Легке створення словника за вашими словами з англійської мови. Автоматичний переклад.": "Easily create a vocabulary list from your English words. Automatic translation.", "Словник з ваших англійських слів з автоперекладом.": "A vocabulary list from your words, auto-translated.", "Швидке створення словника за вашими словами": "Builds a vocabulary list from your words fast", "Працює з ШІ": "Works with AI", "Живий перегляд: Voc+": "Live preview: Voc+", "Перший зручний онлайн зошит з величезною кількістю інтуїтивно зрозумілих функцій.": "The first convenient online notebook with a huge number of intuitive features.", "Зручний онлайн-зошит із безліччю зрозумілих функцій.": "A handy online notebook with many clear features.", "Наочність на уроці": "Visual support in class", "Використання вбудованого ШІ": "Built-in AI", "Зручні інструменти для різного роду уроків": "Handy tools for all kinds of lessons", "Живий перегляд: Суперзошит!": "Live preview: SuperNotebook!", "Сайт для читання вголос у класі. Вставляєш текст, задаєш темп у словах за хвилину, тиснеш «Старт», і діти читають разом з екраном.": "A site for reading aloud in class. Paste a text, set the pace in words per minute, press “Start”, and students read along with the screen.", "Читання вголос у класі в заданому темпі разом з екраном.": "Reading aloud in class at a set pace, with the screen.", "4 режими: по одному слову, по кілька слів, по реченнях зі шкалою часу, караоке з підсвіткою": "4 modes: word by word, word groups, sentences with a timeline, highlighted karaoke", "Темп можна змінювати прямо під час читання": "Change the pace while reading", "Світла й темна теми та три мови інтерфейсу: 🇺🇦 🇬🇧 🇩🇪": "Light and dark themes and three interface languages: 🇺🇦 🇬🇧 🇩🇪", "Живий перегляд: Ритмо": "Live preview: Rhythmo", "Кожен метод — окремий спосіб проаналізувати урок. Вчитель показує — учні відповідають усно або в зошиті.": "Each method is a separate way to reflect on a lesson. The teacher shows it, students answer aloud or in their notebooks.", "Різні методи рефлексії, щоб проаналізувати урок із класом.": "Different reflection methods to review a lesson together.", "Підходить для рефлексії уроку": "Great for lesson reflection", "Активно залучає клас": "Actively engages the class", "Швидкий результат за хвилину": "Quick results in a minute", "Живий перегляд: Рефлексія уроку": "Live preview: Lesson Reflection", "Повний список неправильних дієслів англійської мови з перекладом, озвучкою і тестами.": "A full list of English irregular verbs with translation, audio and tests.", "Неправильні дієслова з перекладом, озвучкою і тестами.": "Irregular verbs with translation, audio and tests.", "Швидка довідка під рукою": "Quick reference at hand", "Живий перегляд: Неправильні дієслова": "Live preview: Irregular Verbs", "Зручна розминка для вашого уроку англійської. Запускається на весь екран.": "A handy warm-up for your English lesson. Runs in full screen.", "Повноекранна розминка для уроку англійської.": "A full-screen warm-up for your English lesson.", "Ідеально для введення в мовленнєве середовище": "Perfect for getting into the language", "Цікаво та зручно": "Fun and convenient", "Живий перегляд: English WarmUP": "Live preview: English WarmUP", "Рандомний вибір учнів без стресу. Режим соло з барабанною анімацією та генерацією питань ШІ.": "Stress-free random student picking. Solo mode with a drum animation and AI-generated questions.", "Випадковий вибір учнів і генерація питань ШІ.": "Random student picker with AI questions.", "Ідеально для розминки класу": "Perfect for a class warm-up", "Живий перегляд: Класна Рулетка": "Live preview: Class Roulette", "60 загадок — від класичних дитячих питань до складних логічних пасток. Ідеально для розминки.": "60 riddles, from classic children’s questions to tricky logic traps. Ideal for a warm-up.", "60 загадок і логічних пасток для розминки.": "60 riddles and logic traps for a warm-up.", "Зручно та швидко користуватися": "Quick and easy to use", "Живий перегляд: Загадки на логіку": "Live preview: Logic Riddles", "Повторення матеріалу у форматі гри: Pac-Man гра з вбудованою вікториною.": "Revision as a game: Pac-Man with a built-in quiz.", "Повторення матеріалу у грі Pac-Man з вікториною.": "Revise with a Pac-Man game and quiz.", "Формат гри — учні залюбки включаються": "A game format students love to join", "Живий перегляд: Pac-Man English": "Live preview: Pac-Man English", "Інтерактивний тренажер для вивчення часу: встановіть час на стрілковому або цифровому годиннику та дізнайтеся, як його називають англійською, українською і німецькою мовами. Є озвучення, правила і режим перевірки.": "An interactive time trainer: set the time on an analogue or digital clock and learn how to say it in English, Ukrainian and German. With audio, rules and a test mode.", "Вчимо час англійською, українською та німецькою.": "Learn to tell the time in English, Ukrainian and German.", "Живий перегляд: Котра година?": "Live preview: What Time Is It?", "Безкоштовна навчальна гра для уроків: вчитель вставляє власний список слів, гра будується автоматично, а потім ним можна поділитися з учнями одним посиланням.": "A free game for lessons: the teacher pastes a word list, the puzzle builds itself and can be shared with students by a single link.", "Пошук слів із вашого списку, доступний учням за посиланням.": "A word search from your list, shared by link.", "Живий перегляд: Пошук слів · Word Search": "Live preview: Word Search", "Заповніть форму — отримайте готовий промт для генерації навчального інтерактиву.": "Fill in the form and get a ready prompt for generating a learning interactive.", "Готовий промт для навчального інтерактиву з форми.": "A ready prompt for a learning interactive from a form.", "Пише великий промт за вас": "Writes a long prompt for you", "Ви створюєте ігри та інтерактивні завдання за вашим матеріалом як справжній програміст!": "Create games and interactive tasks from your material like a real programmer!", "Живий перегляд: Генератор промту для інтерактиву": "Live preview: Interactive Prompt Generator", "Швидко розраховуйте середній бал учнів. Простий та зручний інтерфейс.": "Quickly calculate students’ average grades. A simple, convenient interface.", "Швидкий і простий розрахунок середнього бала учнів.": "Quick and simple average grade calculation.", "Зручно рахувати бали": "Easy grade counting", "Знімає рутину з адмінроботи": "Takes the routine out of paperwork", "Живий перегляд: Калькулятор середнього балу": "Live preview: Average Grade Calculator", "Онлайн-інструмент для транслітерації прізвища й імені: англійська, німецька мови.": "An online tool for transliterating names and surnames: English and German.", "Транслітерація імені та прізвища англійською й німецькою.": "Transliterate names into English and German.", "Згідно стандартів: за постановою КМУ від 27 січня 2010 р. № 55": "Follows the standard: Cabinet Resolution No. 55 of 27 January 2010", "Живий перегляд: Транслітерація імені": "Live preview: Name Transliteration", "Безкоштовний генератор QR кодів з можливістю додати логотип та налаштувати стиль.": "A free QR code generator where you can add a logo and customise the style.", "QR-коди з логотипом і власним стилем, безкоштовно.": "Free QR codes with your logo and style.", "Безкоштовно назавжди": "Free forever", "Живий перегляд: Генератор QR кодів": "Live preview: QR Code Generator", "Безкоштовний сервіс із ШІ для легкого видалення фону ваших зображень прямо у браузері.": "A free AI service for easily removing image backgrounds right in the browser.", "Видалення фону зображень за допомогою ШІ у браузері.": "Remove image backgrounds with AI in the browser.", "Використання ШІ": "Uses AI", "Працює із вашими зображеннями": "Works with your images", "Живий перегляд: Видалення фону": "Live preview: Background Remover", "Швидка peer-to-peer передача файлів без хмари. Ніяких реєстрацій — просто посилання.": "Fast peer-to-peer file transfer without the cloud. No sign-up, just a link.", "Передача файлів за посиланням без хмари та реєстрації.": "Send files by link, with no cloud or sign-up.", "Швидка передача файлів": "Fast file transfer", "Працює з будь якого пристрою через браузер та мережу Wi-fi": "Works on any device via a browser and Wi-Fi", "Живий перегляд: Fruit Send": "Live preview: Fruit Send", "Швидко діліться посиланнями з учнями на ваших уроках інформатики.": "Quickly share links with students in your computer science lessons.", "Швидко діліться посиланнями з учнями на уроках.": "Quickly share links with students in class.", "Швидко ділитися посиланнями, текстом чи YouTube відео з вашими учнями на уроці у класі": "Quickly share links, text or YouTube videos with your students in class", "Різні варіанти зворотнього зв'язку": "Several feedback options", "Живий перегляд: ShareSite": "Live preview: ShareSite", "Розширення для Chrome: повертайте, масштабуйте й переміщуйте фото учнівських робіт під час перевірки в Google Classroom.": "A Chrome extension: rotate, zoom and pan photos of student work while checking it in Google Classroom.", "Переверніть фото при перевірці.": "Rotate photos while grading.", "Поворот фото в один клік": "Rotate a photo in one click", "Клавіші R та Shift+R": "R and Shift+R keys", "Встановити розширення": "Install extension", "Розширення для Chrome: показує список присутніх на зустрічі Google Meet без організатора та дає швидко його скопіювати.": "A Chrome extension: lists who is present in a Google Meet call, except the organiser, and lets you copy it quickly.", "Аналітика присутності та зручні інструменти Meet.": "Attendance analytics and handy Meet tools.", "Список учнів в один клік": "Student list in one click", "Швидке копіювання": "Quick copying", "Кінець": "The end", "Знайшли свій інструмент?": "Found your tool?", "Нові розробки, ідеї та записи майстер-класів — у Telegram-блозі. Усе безкоштовно й для педагогів України.": "New projects, ideas and workshop recordings are in the Telegram blog. All free, for Ukraine’s educators.", "Читати Telegram-блог": "Read the Telegram blog", "Дивитися записи вебінарів": "Watch webinar recordings", "Розробки Ігоря Сергійовича.": "Projects by Ihor Serhiiovych.", "Записи вебінарів": "Webinar recordings", "Виступи, вебінари та заняття про ШІ й цифрові інструменти в освіті. Усі записи — одразу тут.": "Talks, webinars and classes on AI and digital tools in education. All recordings are right here.", "Суперзошит: інноваційний засіб наочності та інтерактиву": "SuperNotebook: an innovative tool for visual and interactive learning", "Запис зустрічі": "Meeting recording", "Осінній інтенсив 2026. Безпека в еру ШІ: цифрова грамотність в освітніх практиках": "Autumn intensive 2026. Safety in the AI era: digital literacy in educational practice", "Запис виступу · видавництво «Ранок» та ХНПУ імені Г. С. Сковороди": "Talk recording · Ranok Publishing and H. S. Skovoroda Kharkiv University", "Створення навчального контенту та AI-інструменти у роботі вчителя": "Creating learning content and AI tools in a teacher’s work", "Запис вебінару": "Webinar recording", "Цифрові інструменти та ШІ в освіті — заняття онлайн-студії": "Digital tools and AI in education: online studio class", "Запис заняття": "Class recording", "Основи роботи з нейромережами для початківців": "Neural network basics for beginners", "Запис майстер-класу": "Workshop recording", "Інтерактивність та цифрові рішення для сучасного навчання": "Interactivity and digital solutions for modern learning", "Запис виступу": "Talk recording", "Цифрові інструменти та ефективна організація навчання": "Digital tools and effective organisation of learning", "Штучний інтелект в освіті та створення навчального контенту": "Artificial intelligence in education and creating learning content", "Штучний інтелект в освіті та сучасні підходи до навчання": "Artificial intelligence in education and modern teaching approaches", "Сучасні інструменти та ефективний урок": "Modern tools and an effective lesson", "Від паперу до інтерактиву: можливості Суперзошита": "From paper to interactive: what SuperNotebook can do", "Розробки Ігоря Сергійовича — для педагогів України.": "Projects by Ihor Serhiiovych, for Ukraine’s educators.", "На початок": "Back to top", "Повернути скрол": "Back to scrolling", "Нічого не знайдено. Спробуйте інше слово.": "Nothing found. Try another word."};
+ const UK=Object.fromEntries(Object.entries(EN).map(([u,e])=>[e,u]));
+ const btn=document.getElementById('lang'),ATTR=['aria-label','title','placeholder','alt','data-title'];
+ let lang='uk';
+ const tr=v=>{const k=v.replace(/\s+/g,' ').trim(),m=lang==='en'?EN:UK;return Object.prototype.hasOwnProperty.call(m,k)?v.match(/^\s*/)[0]+m[k]+v.match(/\s*$/)[0]:v;};
+ const originals=new WeakMap();
+ function swap(node,key,get,set){
+  let o=originals.get(node);
+  if(!o)originals.set(node,o={});
+  if(!(key in o))o[key]=get();
+  lang='en';
+  const en=tr(o[key]);
+  return en;
+ }
+ function apply(next){
+  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('script,style,.ttl,#flist,#lang')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const texts=[];
+  while(walker.nextNode())texts.push(walker.currentNode);
+  texts.forEach(n=>{const en=swap(n,'t',()=>n.nodeValue);n.nodeValue=next==='en'?en:originals.get(n).t;});
+  document.querySelectorAll(ATTR.map(a=>'['+a+']').join(',')).forEach(el=>ATTR.forEach(a=>{
+   if(el===btn||!el.hasAttribute(a))return;
+   const en=swap(el,a,()=>el.getAttribute(a));
+   el.setAttribute(a,next==='en'?en:originals.get(el)[a]);
+  }));
+  document.querySelectorAll('.ttl').forEach(h=>{
+   const en=swap(h,'h',()=>h.getAttribute('aria-label')),text=next==='en'?en:originals.get(h).h;
+   h.setAttribute('aria-label',text);
+   h.textContent='';
+   text.trim().split(/\s+/).forEach((word,k)=>{const w=document.createElement('span'),i=document.createElement('i');w.className='w';w.setAttribute('aria-hidden','true');i.style.setProperty('--k',k);i.textContent=word;w.append(i);h.append(w);});
+  });
+  const title=swap(document.documentElement,'title',()=>document.title);
+  document.title=next==='en'?title:originals.get(document.documentElement).title;
+  lang=next;
+  document.documentElement.lang=next;
+  btn.textContent=next==='en'?'UA':'EN';
+  btn.setAttribute('aria-label',next==='en'?'Українською':'Switch to English');
+  try{localStorage.setItem('lang',next);}catch(e){}
+  dispatchEvent(new Event('resize'));
+ }
+ btn.addEventListener('click',()=>apply(lang==='en'?'uk':'en'));
+ new MutationObserver(list=>{
+  if(lang!=='en')return;
+  list.forEach(m=>m.addedNodes.forEach(n=>{
+   if(n.nodeType===3&&n.parentElement&&!n.parentElement.closest('.ttl')){const v=tr(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v;}
+   else if(n.nodeType===1&&n.tagName==='P'&&n.closest('#flist'))n.textContent=tr(n.textContent);
+  }));
+ }).observe(document.body,{childList:true,subtree:true});
+ let saved=null;
+ try{saved=localStorage.getItem('lang');}catch(e){}
+ if(saved==='en')apply('en');
+})();
 </script>
 </body>
 </html>
